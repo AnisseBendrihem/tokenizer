@@ -1,0 +1,25 @@
+{
+  "name": "tokenizer-mamumi42",
+  "version": "1.0.0",
+  "description": "Mamumi42 (MM42) - BEP-20 token on BNB Smart Chain Testnet",
+  "scripts": {
+    "compile": "hardhat compile",
+    "test": "hardhat test",
+    "demo": "hardhat run deployment/demo.js",
+    "deploy:testnet": "hardhat run deployment/deploy-token.js --network bscTestnet",
+    "deploy:multisig": "hardhat run deployment/deploy-multisig.js --network bscTestnet",
+    "demo:multisig": "hardhat run deployment/multisig-demo.js --network bscTestnet"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^6.1.2",
+    "dotenv": "^18.0.10",
+    "hardhat": "^2.30.0"
+  },
+  "dependencies": {
+    "@openzeppelin/contracts": "^5.6.1"
+  }
+}
