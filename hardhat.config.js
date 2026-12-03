@@ -23,6 +23,7 @@ module.exports = {
       url: process.env.BSC_TESTNET_RPC || "https://data-seed-prebsc-1-s1.bnbchain.org:8545",	// le noeud a qui on envoie nos transaction
       chainId: 97,
       accounts: [PRIVATE_KEY, PRIVATE_KEY_2].filter(Boolean),	// les wallet qui signent (le 1er deploie), on garde que les cles remplies dans le .env
+      gasPrice: 500_000_000,	// on fixe le prix du gas a 0.5 gwei, sinon hardhat devine parfois trop bas et le noeud refuse (minimum 0.1 gwei)
     },
   },
 
